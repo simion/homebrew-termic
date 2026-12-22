@@ -1,11 +1,11 @@
 cask "termic" do
-  version "2.6.2"
+  version "2.6.3"
   # Universal macOS binary — single DMG that runs natively on Apple
   # Silicon AND Intel (arm64 + x86_64 fused via lipo at build time).
   # The `# @sha-arm` trailing anchor is load-bearing: release workflow
   # bump-tap job sed-targets this line. Name kept "sha-arm" for sed
   # back-compat; the binary itself is universal.
-  sha256 "a73c23747d98be5d79aa7cb11e137d2c696366b390445e77cef6dd08b196bd52" # @sha-arm
+  sha256 "ba2536b67fca4edd3fa8d2d8adb5c6e5b5038c2c680344fcf7b91b8edcf92142" # @sha-arm
 
   url "https://github.com/simion/termic/releases/download/v#{version}/Termic_#{version}_universal.dmg"
   name "Termic"
